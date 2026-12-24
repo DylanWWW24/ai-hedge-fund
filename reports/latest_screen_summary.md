@@ -1,6 +1,6 @@
 # Daily ai-hedge-fund stock screen
 
-- Run time: 2026-12-24 15:12:06 Asia/Taipei
+- Run time: 2026-12-24 22:20:41 Asia/Taipei
 - Session: 14:40
 - ai-hedge-fund status: aiHF skipped: missing LLM API key secret
 
@@ -9,7 +9,7 @@
 |688035|德邦科技|55.00|n/a|回避|0.0%|现价55.00低于硬止损78.00|
 |603931|格林达|27.26|n/a|观察|0.0%|核心事件尚未由公告/互动易/财报确认|
 |688596|正帆科技|50.27|n/a|回避|0.0%|毛利率下行且项目利润波动，暂不满足买入条件|
-|688602|康鹏科技|5.59|n/a|回避|0.0%|亏损修复不足，未满足建仓条件|
-|002971|和远气体|29.94|n/a|回避|0.0%|估值高且利润弹性不足，暂不满足建仓条件|
+|688602|康鹏科技|5.58|n/a|回避|0.0%|亏损修复不足，未满足建仓条件|
+|002971|和远气体|30.06|n/a|回避|0.0%|估值高且利润弹性不足，暂不满足建仓条件|
 
 Hard rule: this report does not place orders; event confirmation, research-report count, and official disclosure checks remain hard gates.
